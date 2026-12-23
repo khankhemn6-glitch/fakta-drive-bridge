@@ -222,5 +222,37 @@
     "audio_status": "gemini-3.8-flash-tts:Fola",
     "duration_sec": 61.0,
     "timestamp_wib": "2026-12-23T07:20:30.025962+07:00"
+  },
+  {
+    "status": "published",
+    "asset_id": "6b2b59b7084b6bffa11dd7e8",
+    "organizationId": "6b29a73db427d99812cf4b6a",
+    "channel_count": 1,
+    "success_count": 1,
+    "failed_count": 0,
+    "channels": [
+      {
+        "service": "tiktok",
+        "channelId": "6b29a7c201be4a856ca4c15a",
+        "channelName": "fakta.studio",
+        "status": "published",
+        "post_id": "6b2b59b8c966e5f43c0ce7b8"
+      }
+    ],
+    "results_by_service": {
+      "tiktok": {
+        "service": "tiktok",
+        "channelId": "6b29a7c201be4a856ca4c15a",
+        "channelName": "fakta.studio",
+        "status": "published",
+        "post_id": "6b2b59b8c966e5f43c0ce7b8"
+      }
+    },
+    "timestamp_utc": "2026-12-23T05:18:58.702796+00:00",
+    "folder_name": "video_0010",
+    "mode": "B-3D",
+    "audio_status": "gemini-3.8-flash-tts:Fola",
+    "duration_sec": 61.0,
+    "timestamp_wib": "2026-12-23T12:18:58.702822+07:00"
   }
 ]
